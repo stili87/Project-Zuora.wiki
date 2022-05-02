@@ -1,1 +1,50 @@
-A list of features
+# MVP FEATURE LIST
+
+## 1. New account creation, log in, log out, and guest/demo login
+
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in (like asking questions and liking posts).
+* Logged in users are directed to their profile page which displays their questions.
+* Logged out users are directed to a page displaying several recent questions.
+* Profile Page shows questions, answers, follows, bio
+
+## 2. Hosting on Heroku
+
+## 3. Questions
+
+* Logged in users can post questions.
+* Logged in users can edit their own questions.
+* All users can view a sampling of the most recent questions.
+
+## 4. Answers
+
+* Logged in users can answer questions.
+* Logged in users can edit their own answers.
+
+## 5. Likes
+
+* Logged in users can like and unlike tweets and comments. 
+* All users can see likes.
+
+## 6. Tags for Topics
+
+* Each question has a tag for a game.
+* Users can click on tags to view a list of recent questions on that game.
+
+## 7. Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
+
+
+## 8. Additional Functionality
+* Search Questions - regex involved
+* Order by Popularity
+* Replies to Comments
+* Follows
