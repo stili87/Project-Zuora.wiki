@@ -24,7 +24,7 @@
 
 ## 5. Likes
 
-* Logged in users can like and unlike tweets and comments. 
+* Logged in users can like and unlike questions and comments. 
 * All users can see likes.
 
 ## 6. Tags for Topics
