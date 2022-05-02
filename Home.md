@@ -1,3 +1,3 @@
 Welcome to the Project-Zora wiki!
 
-{Feature List}(./feature-list)
+[Feature List](./feature-list)
