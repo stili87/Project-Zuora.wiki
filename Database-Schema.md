@@ -30,6 +30,8 @@ table users {
   pic text
   comments integer [ref: < comments.id]
   credentials text
+  userName text
+  password text
 }
 
 table comments {
