@@ -31,6 +31,8 @@
 
 * Each question has a tag for a game.
 * Users can click on tags to view a list of recent questions on that game.
+* User can create a tag for a game not in the database.
+* Tags on the side of the screen
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
