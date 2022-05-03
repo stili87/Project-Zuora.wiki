@@ -50,3 +50,4 @@
 * Order by Popularity
 * Replies to Comments
 * Follows
+* Dark Mode
