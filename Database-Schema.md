@@ -32,6 +32,7 @@ table users {
   credentials text
   userName text
   password text
+  salt text
 }
 
 table comments {
