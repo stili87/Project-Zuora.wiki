@@ -33,6 +33,7 @@ table users {
   userName text
   password text
   salt text
+  fullName text
 }
 
 table comments {
