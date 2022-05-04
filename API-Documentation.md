@@ -17,7 +17,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged-in-user may delete their account
 > `DELETE /users/:id`
 
-## Zora Questions
+## ZORA Questions
 * A logged in user may ask a question pertaining to a video game
 > `POST /questions`
 * A logged in user may edit their own question.
@@ -25,7 +25,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may delete their own question.
 > `PUT /questions/:id`
 
-## Zora Answers
+## ZORA Answers
 * A logged in user may ask answer a question pertaining to a video game
 > `POST /answers`
 * A logged in user may edit their own answer.
@@ -33,7 +33,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may delete their own question.
 > `PUT /answers/:id`
 
-## Zora Likes
+## ZORA Likes
 * A logged in user may like a question
 >`POST /questions/:id/like
 * A logged in user may unlike a question
