@@ -8,8 +8,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Zora Answers
 * A logged in user may delete or edit one of their own Answers, removing it from the list of visible Answers without causing a refresh/redirect.
-* * DELETE /answers/:id
-* * PUT /answers/:id
+* `DELETE /answers/:id`
+* `PUT /answers/:id`
 
 ## Zora Likes
 * A logged in user may like or unlike an answer.
