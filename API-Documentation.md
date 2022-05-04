@@ -23,7 +23,15 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may edit their own question.
 > `PUT /questions/:id`
 * A logged in user may delete their own question.
-> `PUT /questions/:id`
+> `DELETE /questions/:id`
+
+## ZORA Comments
+* A logged in user may leave a comment on an answer
+> `POST /comments`
+* A logged in user may edit their own comment.
+> `PUT /comments/:id`
+* A logged in user may delete their own comment.
+> `DELETE /comments/:id`
 
 ## ZORA Answers
 * A logged in user may ask answer a question pertaining to a video game
@@ -31,7 +39,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may edit their own answer.
 > `PUT /answers/:id`
 * A logged in user may delete their own question.
-> `PUT /answers/:id`
+> `DELETE /answers/:id`
 
 ## ZORA Likes
 * A logged in user may like a question
