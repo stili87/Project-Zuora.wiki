@@ -3,3 +3,5 @@ Welcome to the Project-Zora wiki!
 [Feature List](./feature-list)
 
 [Database Schema](./database-schema)
+
+[User Stories](./user-stories)
