@@ -5,3 +5,5 @@ Welcome to the Project-Zora wiki!
 [Database Schema](./database-schema)
 
 [User Stories](./user-stories)
+
+[API Documentation](./api-documentation)
