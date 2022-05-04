@@ -20,3 +20,7 @@ As a Zoran, I'd like to be able to submit and edit answers to questions in order
 
 ### Tags
 As a Zoran, I'd like to be able to apply _tags_ to my questions to increase visibility to increase likelihood of garnering quality answers.
+
+
+### Likes
+As a Zoran, I'd like to be able to vote for answers I find most helpful and see how helpful my answers are, compared to others.
