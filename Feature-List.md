@@ -5,22 +5,26 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like asking questions and liking posts).
-* Logged in users are directed to their profile page which displays their questions.
+* Logged in users are directed to their profile page which displays their questions and biography.
 * Logged out users are directed to a page displaying several recent questions.
 * Profile Page shows questions, answers, follows, bio
+* Users can edit profile information
 
 ## 2. Hosting on Heroku
+* Stili will figure it out.
 
 ## 3. Questions
 
 * Logged in users can post questions.
 * Logged in users can edit their own questions.
-* All users can view a sampling of the most recent questions.
+* Logged in users can delete their own questions.
+* All users can view a sampling(10?) of the most recent questions.
 
 ## 4. Answers
 
 * Logged in users can answer questions.
 * Logged in users can edit their own answers.
+* Logged in users can delete their own answers.
 
 ## 5. Likes
 
