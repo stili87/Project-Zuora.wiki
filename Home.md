@@ -7,3 +7,5 @@ Welcome to the Project-Zora wiki!
 [User Stories](./user-stories)
 
 [API Documentation](./api-documentation)
+
+[Front End Routes](./front-end-routes)
