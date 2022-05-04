@@ -25,6 +25,7 @@
 * Logged in users can answer questions.
 * Logged in users can edit their own answers.
 * Logged in users can delete their own answers.
+* Answer with most likes are listed first on the question. 
 
 ## 5. Likes
 
@@ -55,3 +56,4 @@
 * Replies to Comments
 * Follows
 * Dark Mode
+* Maybe be able to sort questions by different variables.
