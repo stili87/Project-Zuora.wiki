@@ -27,19 +27,26 @@
 * Logged in users can delete their own answers.
 * Answer with most likes are listed first on the question. 
 
-## 5. Likes
+## 5. Comments on Answers
+* Ordered by date created
+* Can be liked
+* Logged in users can comment on answers.
+* Logged in users can edit their own comments.
+* Logged in users can delete their own comments.
+
+## 6. Likes
 
 * Logged in users can like and unlike questions and comments. 
 * All users can see likes.
 
-## 6. Tags for Topics
+## 7. Tags for Topics
 
 * Each question has a tag for a game.
 * Users can click on tags to view a list of recent questions on that game.
 * User can create a tag for a game not in the database.
 * Tags on the side of the screen
 
-## 7. Production README
+## 8. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
@@ -50,10 +57,11 @@
 * Code snippets to highlight the best code
 
 
-## 8. Additional Functionality
+## 9. Additional Functionality
 * Search Questions - regex involved
 * Order by Popularity
 * Replies to Comments
 * Follows
 * Dark Mode
 * Maybe be able to sort questions by different variables.
+* Dislikes? - auto hide if too low
