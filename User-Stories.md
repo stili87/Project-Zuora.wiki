@@ -18,8 +18,11 @@ As a Zoran, I'd like to be able to make inquiries particular to my needs so that
 As a Zoran, I'd like to be able to submit and edit answers to questions in order to contribute my own knowledge to the community.
 
 
-### Tags
+## Tags
 As a Zoran, I'd like to be able to apply _tags_ to my questions to increase visibility to increase likelihood of garnering quality answers.
+### Criteria
+* Ability to add tags to questions
+* Ability to search questions by tag name
 
 
 ## Likes
