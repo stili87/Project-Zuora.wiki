@@ -1,6 +1,6 @@
 # USERS
 ## Sign Up
-* As an unregistered user, I want to be able to make an account to sign in.
+As an unregistered user, I want to be able to make an account to sign in.
 
 **Acceptance Criteria**
 * There exists a signup page with a signup form.
@@ -14,7 +14,8 @@ As a Zoran, I would like to be able to login so that I can post questions and an
 * Upon sucessful login I am redirected to the main page.
 
 ## Log Out
-As a logged in Zoran, I would like to be able to push a button on each page to log out so my information is safe. 
+As a logged in Zoran, I would like to be able to push a button on each page to log out so my information is safe.
+
 **Acceptance Criteria**
 * There is a button on each page that logs out the user.
 * Once logged out, the user is returned to the home page.
