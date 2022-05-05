@@ -1,6 +1,7 @@
 # USERS
 ## Sign Up
 * As an unregistered user, I want to be able to make an account to sign in.
+
 **Acceptance Criteria**
 * There exists a signup page with a signup form.
 * Signup form includes space for Full Name, email, biography, credentials, username, and password.
