@@ -43,6 +43,12 @@ As a Zoran, I'd like to be able to submit and edit answers to questions in order
 * There is a page where a logged in user can answer questions. 
 * Answers are posted on the main page for all users to see
 
+## Commenting on Answers
+As a Zoran, I'd like to be able to comment on answers in order to disagree or add context to an answer.
+**Acceptance Criteria**
+* There is a page where a logged in user can add a comment on an answer. 
+* Comments are shown under the answer.
+* Comment are able to be deleted. 
 
 ## Tags
 As a Zoran, I'd like to be able to apply _tags_ to my questions to increase visibility to increase likelihood of garnering quality answers.
