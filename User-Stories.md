@@ -5,6 +5,8 @@ As an unregistered user, I want to be able to make an account to sign in.
 **Acceptance Criteria**
 * There exists a signup page with a signup form.
 * Signup form includes space for Full Name, email, biography, credentials, username, and password.
+* If invalid data is entered the user gets an error message.
+* User is automatically logged in. 
 
 ## Login
 As a Zoran, I would like to be able to login so that I can post questions and answers.
@@ -12,6 +14,7 @@ As a Zoran, I would like to be able to login so that I can post questions and an
 **Acceptance Criteria**
 * There exists a sign in form to use email and password to login.
 * Upon sucessful login I am redirected to the main page.
+* If there is an invalid account, show an error. 
 
 ## Log Out
 As a logged in Zoran, I would like to be able to push a button on each page to log out so my information is safe.
