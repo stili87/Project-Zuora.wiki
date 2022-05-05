@@ -8,6 +8,7 @@
 
 ## Login
 As a Zoran, I would like to be able to login so that I can post questions and answers.
+
 **Acceptance Criteria**
 * There exists a sign in form to use email and password to login.
 * Upon sucessful login I am redirected to the main page.
@@ -19,7 +20,8 @@ As a logged in Zoran, I would like to be able to push a button on each page to l
 * Once logged out, the user is returned to the home page.
 
 ## Profile Page
-As a logged in Zoran, I would like to see my posted questions and answers as well as edit or delete them. 
+As a logged in Zoran, I would like to see my posted questions and answers as well as edit or delete them.
+
 **Acceptance Criteria**
 * A user can go to a profile page showing recent questions and answers.
 * A user can edit or delete their questions and answers from their profile page. 
@@ -27,11 +29,13 @@ As a logged in Zoran, I would like to see my posted questions and answers as wel
 
 ## Viewing Content without Logging In
 As a potential Zoran, I would like to be able to browse commonly asked video-game-related questions and answers to determine the value becoming a Zoran might offer.
+
 **Acceptance Criteria**
 * There is a home page that shows the most recent questions and answers. 
 
 ## Asking Questions
 As a Zoran, I'd like to be able to make inquiries particular to my needs so that I can gain value from the knowledge base of the Zora community.
+
 **Acceptance Criteria**
 * There is a page where a logged in user can ask a question
 * Questions are posted on the main page for all users to see
@@ -40,12 +44,14 @@ As a Zoran, I'd like to be able to make inquiries particular to my needs so that
 
 ## Answering Questions
 As a Zoran, I'd like to be able to submit and edit answers to questions in order to contribute my own knowledge to the community.
+
 **Acceptance Criteria**
 * There is a page where a logged in user can answer questions. 
 * Answers are posted on the main page for all users to see
 
 ## Commenting on Answers
 As a Zoran, I'd like to be able to comment on answers in order to disagree or add context to an answer.
+
 **Acceptance Criteria**
 * There is a page where a logged in user can add a comment on an answer. 
 * Comments are shown under the answer.
@@ -53,6 +59,7 @@ As a Zoran, I'd like to be able to comment on answers in order to disagree or ad
 
 ## Tags
 As a Zoran, I'd like to be able to apply _tags_ to my questions to increase visibility to increase likelihood of garnering quality answers.
+
 **Acceptance Criteria**
 * Ability to add tags to questions.
 * Ability to search questions by tag name.
@@ -61,5 +68,6 @@ As a Zoran, I'd like to be able to apply _tags_ to my questions to increase visi
 
 ## Likes
 As a Zoran, I'd like to be able to like and unlike for questions and answers I find most helpful and see how helpful my answers are, compared to others.
+
 **Acceptance Criteria**
 * Each displayed question and answer has a like button that will increase a number on the page for the number of likes. 
