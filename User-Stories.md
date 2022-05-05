@@ -47,10 +47,12 @@ As a Zoran, I'd like to be able to submit and edit answers to questions in order
 ## Tags
 As a Zoran, I'd like to be able to apply _tags_ to my questions to increase visibility to increase likelihood of garnering quality answers.
 **Acceptance Criteria**
-* Ability to add tags to questions
-* Ability to search questions by tag name
-* Ability to create 
+* Ability to add tags to questions.
+* Ability to search questions by tag name.
+* Ability to create tags for games that are missing. 
 
 
 ## Likes
-As a Zoran, I'd like to be able to vote for answers I find most helpful and see how helpful my answers are, compared to others.
+As a Zoran, I'd like to be able to like and unlike for questions and answers I find most helpful and see how helpful my answers are, compared to others.
+**Acceptance Criteria**
+* Each displayed question and answer has a like button that will increase a number on the page for the number of likes. 
