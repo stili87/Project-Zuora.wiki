@@ -1,12 +1,15 @@
 https://dbdiagram.io/
 
+media text ![database-schema](https://user-images.githubusercontent.com/59978288/167034938-a80155dc-b449-4c9c-98c5-8cc2799def5a.png)
+
+
 table questions {
 id int [pk, increment]
 title text
 content text
 tagId integer [ref: > tags.id]
 likes integer
-media text 
+
 userId integer [ref: > users.id]
 }
 
