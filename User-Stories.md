@@ -1,28 +1,55 @@
-## Accounts/Login
-As a Zoran, I would like to be able to login so that I have personalized viewing and interaction experience.
+# USERS
+## Sign Up
+* As an unregistered user, I want to be able to make an account to sign in.
+**Acceptance Criteria**
+* There exists a signup page with a signup form.
+* Signup form includes space for Full Name, email, biography, credentials, username, and password.
 
+## Login
+As a Zoran, I would like to be able to login so that I can post questions and answers.
+**Acceptance Criteria**
+* There exists a sign in form to use email and password to login.
+* Upon sucessful login I am redirected to the main page.
+
+## Log Out
+As a logged in Zoran, I would like to be able to push a button on each page to log out so my information is safe. 
+**Acceptance Criteria**
+* There is a button on each page that logs out the user.
+* Once logged out, the user is returned to the home page.
+
+## Profile Page
+As a logged in Zoran, I would like to see my posted questions and answers as well as edit or delete them. 
+**Acceptance Criteria**
+* A user can go to a profile page showing recent questions and answers.
+* A user can edit or delete their questions and answers from their profile page. 
+* A user can delete their profile from their profile page.
 
 ## Viewing Content without Logging In
-As a potential Zoran, I would like to be able to browse commonly asked video-game-related questions and answers to determine the value becoming a zoran might offer.
-
-
-## Referencing Previously asked/answered Questions
-As a Zoran, I would like to have easy accessibility to my previous interactions which will make it easier for me to refer to, update, or respond to new comments.
-
+As a potential Zoran, I would like to be able to browse commonly asked video-game-related questions and answers to determine the value becoming a Zoran might offer.
+**Acceptance Criteria**
+* There is a home page that shows the most recent questions and answers. 
 
 ## Asking Questions
 As a Zoran, I'd like to be able to make inquiries particular to my needs so that I can gain value from the knowledge base of the Zora community.
+**Acceptance Criteria**
+* There is a page where a logged in user can ask a question
+* Questions are posted on the main page for all users to see
+* Questions can be tagged with a particular game.
 
 
 ## Answering Questions
 As a Zoran, I'd like to be able to submit and edit answers to questions in order to contribute my own knowledge to the community.
+**Acceptance Criteria**
+* There is a page where a logged in user can answer questions. 
+* Answers are posted on the main page for all users to see
 
 
 ## Tags
 As a Zoran, I'd like to be able to apply _tags_ to my questions to increase visibility to increase likelihood of garnering quality answers.
-### Criteria
+**Acceptance Criteria**
 * Ability to add tags to questions
 * Ability to search questions by tag name
+* Ability to create 
 
 
 ## Likes
