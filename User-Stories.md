@@ -44,14 +44,17 @@ As a Zoran, I'd like to be able to make inquiries particular to my needs so that
 * There is a page where a logged in user can ask a question
 * Questions are posted on the main page for all users to see
 * Questions can be tagged with a particular game.
-
+* If a question does not meet certain criteria (too long, or too short etc) an error is displayed. 
+* User should be redirected to the main page which shows the new question. 
 
 ## Answering Questions
 As a Zoran, I'd like to be able to submit and edit answers to questions in order to contribute my own knowledge to the community.
 
 **Acceptance Criteria**
 * There is a page where a logged in user can answer questions. 
-* Answers are posted on the main page for all users to see
+* Answers are posted on the main page for all users to see.
+* If an answer does not meet certain criteria (too long, or too short etc) an error is displayed. 
+* User should be redirected to the main page which shows the question and the answer. 
 
 ## Commenting on Answers
 As a Zoran, I'd like to be able to comment on answers in order to disagree or add context to an answer.
@@ -60,6 +63,8 @@ As a Zoran, I'd like to be able to comment on answers in order to disagree or ad
 * There is a page where a logged in user can add a comment on an answer. 
 * Comments are shown under the answer.
 * Comment are able to be deleted. 
+* If a comment does not meet certain criteria (too long, or too short etc) an error is displayed. 
+* User should be redirected to the main page which shows the comment and the answer. 
 
 ## Tags
 As a Zoran, I'd like to be able to apply _tags_ to my questions to increase visibility to increase likelihood of garnering quality answers.
@@ -75,3 +80,4 @@ As a Zoran, I'd like to be able to like and unlike for questions and answers I f
 
 **Acceptance Criteria**
 * Each displayed question and answer has a like button that will increase a number on the page for the number of likes. 
+* If a user clicks the like button again, the like is removed. 
