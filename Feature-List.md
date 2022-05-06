@@ -42,6 +42,7 @@
 ## 7. Tags for Topics
 
 * Each question has a tag for a game.
+* Optional
 * Users can click on tags to view a list of recent questions on that game.
 * User can create a tag for a game not in the database.
 * Tags on the side of the screen
