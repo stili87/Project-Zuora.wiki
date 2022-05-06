@@ -1,6 +1,7 @@
 https://dbdiagram.io/
 
-media text ![database-schema](https://user-images.githubusercontent.com/59978288/167034938-a80155dc-b449-4c9c-98c5-8cc2799def5a.png)
+![Database-Schemea-5 6 22](https://user-images.githubusercontent.com/59978288/167174042-52d49227-fe4c-4f7c-a31e-120f84af80f9.png)
+
 
 
 table questions {
