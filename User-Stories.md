@@ -3,28 +3,38 @@
 ## Splash Page
 
 ## Sign Up
-As an unregistered user, I want to be able to make an account to sign in.
+As an unregistered user, I want to be able to CREATE an account to sign in in order to interact with the web application.
 
 **Acceptance Criteria**
-* There exists a signup page with a signup form.
+* When I’m on the `/signup` page:
 * Signup form includes space for Full Name, email, biography, credentials, username, and password.
 * If invalid data is entered the user gets an error message.
-* User is automatically logged in. 
+* User is automatically logged in so I can access the site’s functionality.
 
-## Login
-As a Zoran, I would like to be able to login so that I can post questions and answers.
+## Demo User
+*As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+**When I'm on either the`/signup` or `/login` pages:
+***I can click on a Demo User button to log me in and allow me access as a normal user.
+***So that I can test the site's features and functionality without needing to stop and enter credentials.
 
-**Acceptance Criteria**
-* There exists a sign in form to use email and password to login.
-* Upon sucessful login I am redirected to the main page.
-* If there is an invalid account, show an error. 
+## Log in
+As a registered and unauthorized user, I want to be able to log-in to the website via a log-in form.
+**Acceptance Criteria
+* When I'm on the /login page:
+** I would like to be able to enter my email and password on a clearly laid out form.
+** I would like the website to log me in upon successful completion of the log-in form.
+***So that I can seamlessly access the site's functionality
+**When I enter invalid data on the log-in form:
+***I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+****So that I can try again without needing to refill forms I entered valid data into.
+
 
 ## Log Out
-As a logged in Zoran, I would like to be able to push a button on each page to log out so my information is safe.
-
 **Acceptance Criteria**
-* There is a button on each page that logs out the user.
-* Once logged out, the user is returned to the home page.
+ *As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+        ** While on any page of the site:
+             ** I can log out of my account and be redirected to a page displaying recent questions.
+               ** So that I can easily log out to keep my information secure.
 
 ## Profile Page
 As a logged in Zoran, I would like to see my posted questions and answers as well as edit or delete them.
@@ -38,7 +48,8 @@ As a logged in Zoran, I would like to see my posted questions and answers as wel
 As a potential Zoran, I would like to be able to browse commonly asked video-game-related questions and answers to determine the value becoming a Zoran might offer.
 
 **Acceptance Criteria**
-* There is a home page that shows the most recent questions and answers. 
+* There is a home page that shows the most recent questions and answers that a non registered user can view. 
+* A non-registered user cannot post questions, answers, or comments. 
 
 ## Asking Questions
 As a Zoran, I'd like to be able to make inquiries particular to my needs so that I can gain value from the knowledge base of the Zora community.
@@ -54,10 +65,11 @@ As a Zoran, I'd like to be able to make inquiries particular to my needs so that
 As a Zoran, I'd like to be able to submit and edit answers to questions in order to contribute my own knowledge to the community.
 
 **Acceptance Criteria**
-* There is a page where a logged in user can answer questions. 
+* When I'm on the /home or a user's page I can write and submit an answer to a question
 * Answers are posted on the main page for all users to see.
 * If an answer does not meet certain criteria (too long, or too short etc) an error is displayed. 
-* User should be redirected to the main page which shows the question and the answer. 
+* User should be redirected to the main page which shows the question and the answer if not already on the /home page. 
+* If on the home page, the page updates without a refresh
 
 ## Commenting on Answers
 As a Zoran, I'd like to be able to comment on answers in order to disagree or add context to an answer.
