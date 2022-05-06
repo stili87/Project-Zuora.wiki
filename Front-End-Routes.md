@@ -1,9 +1,14 @@
 ## Front End Routes
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
+## ZORA Splash
+* All users come to the splash page to login or view questions without logging in. 
+> `GET /`
+
+
 ## ZORA View
 * A NON-logged-in-user or logged-in-user may see recent questions and answers
-> `GET /`
+> `GET /home`
 * A logged-in-user may see their profile page and questions, answers, and comments. 
 > `GET /user/id:`
 
