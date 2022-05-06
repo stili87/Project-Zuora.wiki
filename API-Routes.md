@@ -11,7 +11,16 @@ This web app uses the following API routes to dynamically update the page to cre
 * `DELETE /answers/:id`
 * `PUT /answers/:id`
 
-## Zora Likes
-* A logged in user may like or unlike an answer.
-* `DELETE /like/:id`
-* `POST /like/:id*`
+## ZORA Likes
+* A logged in user may like a question
+>`POST /questions/:id/like`
+* A logged in user may unlike a question
+>`DELETE /questions/:id/like`
+* A logged in user may like an answer
+>`POST /answers/:id/like`
+* A logged in user may unlike an answer
+>`DELETE /answers/:id/like`
+* A logged in user may like a comment
+>`POST /comment/:id/like`
+* A logged in user may unlike a comment
+>`DELETE /comment/:id/like`
