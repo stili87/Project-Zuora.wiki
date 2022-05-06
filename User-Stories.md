@@ -1,4 +1,7 @@
 # USERS
+
+## Splash Page
+
 ## Sign Up
 As an unregistered user, I want to be able to make an account to sign in.
 
