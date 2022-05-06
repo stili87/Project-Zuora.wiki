@@ -12,10 +12,13 @@ As an unregistered user, I want to be able to CREATE an account to sign in in or
 * User is automatically logged in so I can access the site’s functionality.
 
 ## Demo User
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-** When I'm on either the`/signup` or `/login` pages:
-** I can click on a Demo User button to log me in and allow me access as a normal user.
-** So that I can test the site's features and functionality without needing to stop and enter credentials.
+*As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
+
+* * When I'm on either the `/signup` or `/login` pages:
+
+* * I can click on a Demo User button to log me in and allow me access as a normal user.
+
+* * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ## Log in
 As a registered and unauthorized user, I want to be able to log-in to the website via a log-in form.
