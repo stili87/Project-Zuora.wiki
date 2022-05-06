@@ -19,6 +19,7 @@
 * Logged in users can edit their own questions.
 * Logged in users can delete their own questions.
 * All users can view a sampling(10?) of the most recent questions.
+* Ability to Search Questions
 
 ## 4. Answers
 
