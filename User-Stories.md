@@ -63,24 +63,37 @@ As a Zoran, I'd like to be able to submit and edit answers to questions in order
 As a Zoran, I'd like to be able to comment on answers in order to disagree or add context to an answer.
 
 **Acceptance Criteria**
-* There is a page where a logged in user can add a comment on an answer. 
+* Button to add comment on answer.
 * Comments are shown under the answer.
-* Comment are able to be deleted. 
-* If a comment does not meet certain criteria (too long, or too short etc) an error is displayed. 
-* User should be redirected to the main page which shows the comment and the answer. 
 
-## Tags
+## Editing or Deleting Comments
+As a Zoran, I'd like to be able to edit or delete my comments.
+
+**Acceptance Criteria**
+* Button to edit comment. Button to delete comment. 
+* Displays comment form containing previously committed text.
+* Replaced comment in place or removed comment entirely.
+
+## Tags on Questions
 As a Zoran, I'd like to be able to apply _tags_ to my questions to increase visibility to increase likelihood of garnering quality answers.
 
 **Acceptance Criteria**
-* Ability to add tags to questions.
-* Ability to search questions by tag name.
-* Ability to create tags for games that are missing. 
+* Field to add tags to questions in question form.
 
-
-## Likes
-As a Zoran, I'd like to be able to like and unlike for questions and answers I find most helpful and see how helpful my answers are, compared to others.
+## Searching by Tags
+As a Zoran, I'd like to be able to search questions by tags.
 
 **Acceptance Criteria**
-* Each displayed question and answer has a like button that will increase a number on the page for the number of likes. 
-* If a user clicks the like button again, the like is removed. 
+* Ever-present sidebar with list of all Tags which are links to a new page listing each question containing that tag.
+
+## Adding Likes
+As a Zoran, I'd like to be able to like questions and answers I find most helpful and see how helpful my answers are, compared to others.
+
+**Acceptance Criteria**
+* "Like" button on each question and answer that will increase a number on the page for the number of likes.
+
+## Removing Likes
+As a Zoran, I'd like to be able to remove my like from a previously liked question or answer.
+
+**Acceptance Criteria**
+* Clicking the "like" button on a post user has already "liked" will remove the "like" from that post.
