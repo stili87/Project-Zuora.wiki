@@ -9,7 +9,7 @@ title text
 content text
 tagId integer [ref: > tags.id]
 likes integer
-
+media text 
 userId integer [ref: > users.id]
 }
 
@@ -45,8 +45,7 @@ userId integer [ref: > users.id]
 }
 
 table likes {
-  id int [pk, increment] 
-  commentId integer [ref: > comments.id]
+  id int [pk, increment]
   questionId integer [ref: > questions.id]
   userId integer [ref: > users.id]
   answerId integer [ref: > answers.id]
