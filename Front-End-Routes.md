@@ -4,12 +4,9 @@ This web app uses the following API routes to dynamically update the page to cre
 ## ZORA View
 * A NON-logged-in-user or logged-in-user may see recent questions and answers
 > `GET /`
-* A logged-in-user may see their own posted questions and profile page
+* A logged-in-user may see their profile page and questions, answers, and comments. 
 > `GET /user/id:`
-* A logged-in-user may see their own posted answers
-> `GET /user/id:/answers`
-* A logged-in-user may see their own posted comments
-> `GET /user/:id/comments`
+
 
 ## ZORA Account
 * A NON-logged-in-user may view an account creation page
