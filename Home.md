@@ -9,3 +9,5 @@ Welcome to the Project-Zora wiki!
 [API Documentation](./api-documentation)
 
 [Front End Routes](./front-end-routes)
+
+[Design Notes](./design-notes)
