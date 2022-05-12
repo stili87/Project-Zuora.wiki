@@ -1,8 +1,6 @@
 https://dbdiagram.io/
 
-![Database-Schemea-5 6 22](https://user-images.githubusercontent.com/59978288/167174042-52d49227-fe4c-4f7c-a31e-120f84af80f9.png)
-
-
+![Zuora Updated Database Schema](https://user-images.githubusercontent.com/59978288/168133913-94bfa25f-68ec-42f7-9558-83a89b359f41.png)
 
 table questions {
 id int [pk, increment]
@@ -26,7 +24,6 @@ questionId integer [ref: > questions.id]
 userId integer [ref: > users.id]
 streetCred text(100) 
 content text 
-comment integer [ref: < comments.id]
 }
 
 table users { 
@@ -35,7 +32,7 @@ bio text
 picSrc text 
 credentials text
 userName text
-password text
+hashedPassword text
 fullName text 
 }
 
