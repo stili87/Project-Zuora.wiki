@@ -8,39 +8,41 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## ZORA View
 * A NON-logged-in-user or logged-in-user may see recent questions and answers
-> `GET /home`
+> `GET /questions`
 * A logged-in-user may see their profile page and questions, answers, and comments. 
-> `GET /user/id:`
+> `GET /users/id:`
 
 
 ## ZORA Account
 * A NON-logged-in-user may view an account creation page
-> `GET /users/create`
-* A logged-in-user may delete their account
-> `DELETE /users/:id`
+> `GET /users/register`
+* A logged-in-user may edit their account - form
+> `GET /users/edit/:id`
 
 ## ZORA Questions
 * A logged in user may ask a question pertaining to a video game
-> `POST /questions`
-* A logged in user may edit their own question.
-> `PUT /questions/:id`
+> `POST /questions/add`
+* A logged in user may edit their own question. Also can delete question on this page.
+> `GET /questions/:id/edit`
 * A logged in user may delete their own question.
-> `DELETE /questions/:id`
+> `POST /questions/:id/delete`
 
 ## ZORA Comments
 * A logged in user may leave a comment on an answer
-> `POST /comments`
+> `POST /answer/:id/comments`
 * A logged in user may edit their own comment.
-> `PUT /comments/:id`
+> `POST /answer/:answerid/comments/edit/:id`
 * A logged in user may delete their own comment.
-> `DELETE /comments/:id`
+> `POST /answer/:id/comments/delete/:commentid`
 
 ## ZORA Answers
+* Get a form to submit an answer.
+> `GET /questions/:questionId/answers`
 * A logged in user may ask answer a question pertaining to a video game
-> `POST /answers`
+> `POST /question/:questionId/answers`
 * A logged in user may edit their own answer.
-> `PUT /answers/:id`
+> `POST /questions/:questionId/answers/:answerId`
 * A logged in user may delete their own question.
-> `DELETE /answers/:id`
+> `POST /questions/:questionId/answers/:answerId/delete`
 
 
